@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Expiry Checker"
+  short_description: "Query domain registration expiry dates."
+  default_prompt: "查询 example.com 的域名到期时间并总结结果。"
